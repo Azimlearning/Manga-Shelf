@@ -44,6 +44,8 @@ Status words: ⬜ Not started, 🔶 In progress or partial, ✅ Built and verifi
 | 2026-11-30 | Dependencies | `npm audit` | 34 findings (21 in production dependencies) |
 | 2026-11-30 | Live sources and reader | `curl` and headless Chromium against the Vercel site | Table above |
 | 2026-11-30 | Local API under Vite | `curl localhost/api/mangadex` | Returned JavaScript source |
+| 2026-11-30 | Image proxy fix, after deploy of `339efc2` | `curl` and headless Chromium against the live site | `example.com` gets 403; a chapter page returns `image/jpeg`; reader loads 7 of 7 pages |
+| 2026-11-30 | Clean install | `npm ci`, then test, build and type check | All pass |
 
 ## Known gaps
 
