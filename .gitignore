@@ -7,22 +7,37 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies and build output
 node_modules
 dist
 dist-ssr
+coverage
+*.tsbuildinfo
+.vercel
+test-results
+playwright-report
 *.local
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
 
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
 .idea
 .DS_Store
+Thumbs.db
+desktop.ini
 *.suo
 *.ntvs*
 *.njsproj
 *.sln
 *.sw?
 
-# Project specific exclusions
-.claude/
-Manga-Shelf Comprehensive Improvements (1).md
+# Per-machine agent files
+.claude/settings.local.json
+.claude/worktrees/
